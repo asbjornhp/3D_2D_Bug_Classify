@@ -1,0 +1,38 @@
+defaults:
+  - dataset: bugNIST
+  - method: 3d
+  - architecture: ResNet18
+
+
+model: ${architecture.name}
+
+mode: train
+
+exp:
+  name: "bugNIST-test"
+  save_freq: 10
+  seed: 42
+  val_freq: 1
+
+optimizer: Adam
+lr: 0.001
+optimizer_cls:
+  _target_: torch.optim.${optimizer}
+  lr: ${lr}
+
+batch_size: 4
+num_samples_train: !!null #!!null = None
+num_samples_val: !!null
+num_samples_test: !!null
+
+
+checkpoint:
+  dir: checkpoints/${exp.name}/${method.name}/${model}
+  test_iter: best_model
+  time: latest
+
+wandb:
+  project: final_project_martin
+  entity: group_egret
+  mode: "online" # Can set to offline, disabled
+

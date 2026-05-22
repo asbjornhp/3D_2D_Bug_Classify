@@ -1,0 +1,9 @@
+name: 2dBugNIST
+type: 2d
+
+cls:
+  _target_: method.trainer.ResNetTraining
+
+spatial_dims: 2
+n_channels: 3
+epoch: 50

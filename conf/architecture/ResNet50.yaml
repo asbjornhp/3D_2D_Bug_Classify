@@ -1,0 +1,6 @@
+name: ResNet50
+type: ResNet
+
+ResNet50:
+  _target_: model.resnet.resnet50
+  num_classes: 12

@@ -1,0 +1,9 @@
+# @package _global_
+
+dataset:
+  name: bugNIST128
+  model_2d:
+    _target_: dataset.bugNIST.bugNIST2d
+  model_3d:
+    _target_: dataset.bugNIST.bugNIST3d
+

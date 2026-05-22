@@ -1,0 +1,7 @@
+name: ResNet18
+type: ResNet
+
+ResNet18:
+  _target_: model.resnet.resnet18
+  num_classes: 12
+

@@ -1,0 +1,6 @@
+name: ResNet34
+type: ResNet
+
+ResNet34:
+  _target_: model.resnet.resnet34
+  num_classes: 12

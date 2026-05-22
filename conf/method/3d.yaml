@@ -1,0 +1,9 @@
+name: 3dBugNIST
+type: 3d
+
+cls:
+  _target_: method.trainer.ResNetTraining
+
+spatial_dims: 3
+n_channels: 1
+epoch: 50
